@@ -26,8 +26,10 @@
     "@tanstack/router-plugin": "^1.132.0",
     "3d-tiles-renderer": "^0.4.22",
     "lucide-react": "^0.545.0",
+    "maplibre-gl": "^5.20.1",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
+    "react-map-gl": "^8.1.0",
     "tailwindcss": "^4.1.18",
     "three": "^0.183.2"
   },
